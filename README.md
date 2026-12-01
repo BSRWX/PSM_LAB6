@@ -17,7 +17,7 @@ Aplikacja realizuje funkcjonalność wielostrefowego zegara światowego opartego
 
 | Ekran wyboru stref czasowych | Ekran zegarów dla wybranych stref |
 | :---: | :---: |
-| ![Ekran wyboru stref](screeny/ekran1_wybor.png) | ![Ekran zegarów](screeny/ekran2_zegary.png) |
+| ![Ekran wyboru stref](screeny/ekran1_wyboru.png) | ![Ekran zegarów](screeny/ekran2_zegary.png) |
 
 | Zachowanie stanu po obrocie ekranu |
 | :---: |
